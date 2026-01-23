@@ -7,21 +7,21 @@
       "button": {
         "type": "nuxt",
         "style": "primary",
-        "label": "Request Appointment",
-        "aria_label": "Request an appointment",
+        "label": "Request an Appointment",
+        "aria_label": "Request an appointment with Orthoroks",
         "href": "",
         "path": "/contact",
-        "hash": "#contact",
+        "hash": "#form",
         "external": true,
         "include_icon": false,
-        "icon": "phone",
+        "icon": "pencil",
         "color": "black"
       },
       "media_type": "image",
       "image": {
         "src": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-jpg,q-auto,fo-auto/258870461_Happy_girl_and_her_dad_during_a_dental_appointment.jpg",
         "webp": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-webp,q-auto,fo-auto/258870461_Happy_girl_and_her_dad_during_a_dental_appointment.jpg",
-        "alt": "Smiling patients and friendly staff in a modern orthodontic office",
+        "alt": "Orthoroks Orthodontics team smiling with patients in a bright office",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -43,10 +43,10 @@
       "title": "Welcome to Orthoroks",
       "paragraphs": [
         {
-          "text": "Orthoroks may have opened its doors in 2020 but its inception was over a decade ago when Dr. Dutta started practicing and made the promise to deliver a rockstar smile for every patient that she ever treats. Orthoroks offers several orthodontic treatments for kids, teens and adults including ceramic braces, clear aligners/Invisalign, traditional metal braces, InBrace, and surgical ortho treatments."
+          "text": "Orthoroks opened its doors in 2020, but Dr. Richa Dutta\u0019s commitment to excellent orthodontic care stretches back more than a decade. We provide modern, compassionate treatment for children, teens, and adults, including ceramic braces, clear aligners including Invisalign\u00174, traditional metal braces, InBrace lingual options, and surgical orthodontics."
         },
         {
-          "text": "Patients come to an orthodontist seeking a smile that gives them pleasing esthetics along with a healthy smile. The team at Orthoroks listens, then creates a plan that fits each patient’s needs both financially and by treatment modality. Our office is located in the Hunt Valley Towne Centre and new patients are always welcome. Call us today at (410) 498-6464 to schedule."
+          "text": "New patients are always welcome. Appointments are easy to schedule and our small, friendly office focuses on comfortable care and clear communication. Call us today at (410) 498-6464 to get started."
         }
       ],
       "component_options": {
@@ -60,15 +60,15 @@
     },
     {
       "acf_fc_layout": "multi_item_row",
-      "title": "Why Choose Orthoroks",
+      "title": "Why Choose Dr. Dutta",
       "items": [
         {
-          "title": "Comprehensive Care for All Ages",
-          "icon": "tooth-two-v2",
+          "title": "Deep Clinical Training",
+          "icon": "tooth-two-v1",
           "image": {
-            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/29456065_Hispanic_Father_Hugging_Kids.jpg",
-            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/29456065_Hispanic_Father_Hugging_Kids.jpg",
-            "alt": "Saving Money in Piggy Bank",
+            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/104927348_We_promise_to_always_take_very_good_care_of_you.jpg",
+            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/104927348_We_promise_to_always_take_very_good_care_of_you.jpg",
+            "alt": "Orthodontic team discussing treatment options with a family",
             "aria_hidden": false,
             "bgColor": "",
             "imageBackground": false,
@@ -78,7 +78,7 @@
             "loading_mask": "",
             "image_selection_hints": null
           },
-          "text": "We treat kids, teens and adults. From early intervention and airway analysis to adult orthodontics, we tailor treatment to each life stage so results look natural and last.",
+          "text": "Dr. Dutta trained in India, completed advanced standing training at USC, and earned a Masters in Orthodontics at Boston University. That depth of training informs every treatment plan.",
           "add_button": false,
           "button": {
             "button_type": "button",
@@ -90,39 +90,12 @@
           }
         },
         {
-          "title": "Multiple Treatment Options",
-          "icon": "phone",
-          "image": {
-            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/40515651_teeth_with_retainer.jpg",
-            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/40515651_teeth_with_retainer.jpg",
-            "alt": "Happy Couple Celebrating Together",
-            "aria_hidden": false,
-            "bgColor": "",
-            "imageBackground": false,
-            "addLoader": false,
-            "objectPosition": "",
-            "forceAlt": "",
-            "loading_mask": "",
-            "image_selection_hints": null
-          },
-          "text": "Choose from ceramic and metal braces, clear aligner therapy (Invisalign and alternatives), InBrace lingual braces, or coordinated surgical orthodontics when needed.",
-          "add_button": false,
-          "button": {
-            "button_type": "button",
-            "path": "",
-            "hash": "",
-            "href": "",
-            "label": "",
-            "aria": ""
-          }
-        },
-        {
-          "title": "Modern, Family-Focused Practice",
+          "title": "Clinically Current Care",
           "icon": "tooth-check",
           "image": {
-            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/106558480_Modern_dental_practice.jpg",
-            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/106558480_Modern_dental_practice.jpg",
-            "alt": "Dental Check-up with Patient Smiling",
+            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/136172958_Girl_taking_digital_3D_panoramic_dental_x-ray.jpg",
+            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/136172958_Girl_taking_digital_3D_panoramic_dental_x-ray.jpg",
+            "alt": "Digital scanner used for clear aligner treatment planning",
             "aria_hidden": false,
             "bgColor": "",
             "imageBackground": false,
@@ -132,7 +105,34 @@
             "loading_mask": "",
             "image_selection_hints": null
           },
-          "text": "Our Hunt Valley office uses digital scanning, clear communication, and a friendly small-office atmosphere so your family feels comfortable every step of the way.",
+          "text": "She stays current with 30 to 40 hours of continuing education annually and uses digital scans, airway-aware planning, and the latest appliance options.",
+          "add_button": false,
+          "button": {
+            "button_type": "button",
+            "path": "",
+            "hash": "",
+            "href": "",
+            "label": "",
+            "aria": ""
+          }
+        },
+        {
+          "title": "Patient Advocate & Leader",
+          "icon": "tooth-stars",
+          "image": {
+            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/149317615_Group_of_four_dentist_working_together_in_dental_o.jpg",
+            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/149317615_Group_of_four_dentist_working_together_in_dental_o.jpg",
+            "alt": "Orthodontist meets with a patient to review treatment progress",
+            "aria_hidden": false,
+            "bgColor": "",
+            "imageBackground": false,
+            "addLoader": false,
+            "objectPosition": "",
+            "forceAlt": "",
+            "loading_mask": "",
+            "image_selection_hints": null
+          },
+          "text": "A community-minded clinician, Dr. Dutta has served as a delegate and leader in professional orthodontic groups and mentors colleagues across the region.",
           "add_button": false,
           "button": {
             "button_type": "button",
@@ -147,12 +147,12 @@
       "button": {
         "type": "nuxt",
         "style": "secondary",
-        "label": "Request Appointment",
-        "aria_label": "Request an appointment",
+        "label": "",
+        "aria_label": "",
         "href": "",
-        "path": "/contact",
-        "hash": "#contact",
-        "external": true,
+        "path": "",
+        "hash": "",
+        "external": false,
         "include_icon": false,
         "icon": "pencil",
         "color": "black"
@@ -177,14 +177,14 @@
         {
           "has_heading": false,
           "heading": "",
-          "text": "Dr. Richa Dutta is an orthodontist, entrepreneur, mother, and community leader who built Orthoroks around the promise of delivering confident, healthy smiles. She completed advanced orthodontic training through an advanced standing program at USC and holds a Masters in Orthodontics from Boston University. Dr. Dutta emphasizes compassionate care, digital workflows including intraoral scanning, and continued education to offer options like InBrace lingual braces and clear aligner therapy."
+          "text": "Dr. Richa Dutta is an orthodontist, entrepreneur, mother, and community advocate who loves designing confident, healthy smiles. She combines compassionate care with modern techniques, offering options from clear aligners to lingual InBrace braces. Office hours are Monday through Thursday, 7:30am to 5:30pm, and Friday 7:30am to 4:00pm. Call (410) 498-6464 or email contact@orthoroks.com to schedule."
         }
       ],
       "accordion": [],
       "image": {
         "src": "https://orthoroks.com/wp-content/uploads/dr-dutta.jpg",
-        "webp": "",
-        "alt": "Dr. Richa Dutta, founder and orthodontist at Orthoroks",
+        "webp": "https://orthoroks.com/wp-content/uploads/dr-dutta.jpg",
+        "alt": "Dr. Richa Dutta, orthodontist at Orthoroks",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -195,7 +195,7 @@
         "image_selection_hints": null
       },
       "video": {
-        "type": "file",
+        "type": "embedded",
         "src": ""
       },
       "buttons": [
@@ -203,14 +203,14 @@
           "button": {
             "type": "nuxt",
             "style": "secondary",
-            "label": "Learn About Dr. Dutta",
-            "aria_label": "Learn about Dr. Richa Dutta",
+            "label": "Meet Dr. Dutta",
+            "aria_label": "Learn about Dr. Dutta",
             "href": "",
             "path": "/about",
             "hash": "#meet-the-doctor",
             "external": true,
             "include_icon": false,
-            "icon": "tooth-two-v1",
+            "icon": "pencil",
             "color": "black"
           }
         }
@@ -238,10 +238,10 @@
     },
     {
       "acf_fc_layout": "block_masonary_grid",
-      "title": "Explore Our Treatments",
+      "title": "Treatment Options",
       "paragraphs": [
         {
-          "text": "From traditional metal braces to discreet clear aligners, we offer proven treatment options to fit lifestyle and clinical needs."
+          "text": "We offer personalized treatment plans for patients of all ages, from discreet clear aligners to traditional braces and lingual options."
         }
       ],
       "button": {
@@ -254,7 +254,7 @@
         "hash": "",
         "external": true,
         "include_icon": false,
-        "icon": "tooth-stars",
+        "icon": "tooth-outline",
         "color": "black"
       },
       "links": true,
@@ -262,9 +262,9 @@
       "items": [
         {
           "image": {
-            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/163056663_Happy_young_woman_holding_case_with_transparent_te.jpg",
-            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/163056663_Happy_young_woman_holding_case_with_transparent_te.jpg",
-            "alt": "Clear aligner shown next to smiling patient",
+            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/127410354_Invisible_aligners_plastic_braces_dentistry.jpg",
+            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/127410354_Invisible_aligners_plastic_braces_dentistry.jpg",
+            "alt": "Invisalign clear aligners icon",
             "aria_hidden": false,
             "bgColor": "",
             "imageBackground": false,
@@ -274,15 +274,15 @@
             "loading_mask": "",
             "image_selection_hints": null
           },
-          "title": "Clear Aligner Therapy",
+          "title": "Invisalign",
           "path": "/treatments",
-          "hash": "#clear-aligner-therapy"
+          "hash": "#invisalign"
         },
         {
           "image": {
             "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/48486569_teeth_with_braces.jpg",
             "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/48486569_teeth_with_braces.jpg",
-            "alt": "Traditional metal braces on patient",
+            "alt": "Metal braces icon",
             "aria_hidden": false,
             "bgColor": "",
             "imageBackground": false,
@@ -294,13 +294,13 @@
           },
           "title": "Metal Braces",
           "path": "/treatments",
-          "hash": "#metal-braces"
+          "hash": "#metal"
         },
         {
           "image": {
-            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/81317876_Braces_Teeth_Female_Smile.jpg",
-            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/81317876_Braces_Teeth_Female_Smile.jpg",
-            "alt": "Ceramic (clear) braces on teeth",
+            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/196907428.jpg",
+            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/196907428.jpg",
+            "alt": "Ceramic braces icon",
             "aria_hidden": false,
             "bgColor": "",
             "imageBackground": false,
@@ -312,13 +312,13 @@
           },
           "title": "Ceramic Braces",
           "path": "/treatments",
-          "hash": "#ceramic-braces"
+          "hash": "#ceramic"
         },
         {
           "image": {
-            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/135513818_Clear_braces_-_invisible_brackets_for_teeth_straig.jpg",
-            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/135513818_Clear_braces_-_invisible_brackets_for_teeth_straig.jpg",
-            "alt": "Surgical orthodontics illustration showing coordinated care",
+            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/211024688_Woman_Wearing_Clear_Aligner_In_Dental_Clinic.jpg",
+            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/211024688_Woman_Wearing_Clear_Aligner_In_Dental_Clinic.jpg",
+            "alt": "InBrace lingual braces logo",
             "aria_hidden": false,
             "bgColor": "",
             "imageBackground": false,
@@ -328,9 +328,9 @@
             "loading_mask": "",
             "image_selection_hints": null
           },
-          "title": "Surgical Orthodontics",
+          "title": "InBrace",
           "path": "/treatments",
-          "hash": "#surgical-orthodontics"
+          "hash": "#inbrace"
         }
       ],
       "component_options": {
@@ -344,25 +344,30 @@
     },
     {
       "acf_fc_layout": "multi_item_testimonial",
-      "title": "What Our Patients Are Saying",
-      "review_text": "Leave us a Review!",
-      "links": [],
+      "title": "What\u0019s everyone saying",
+      "review_text": "Read a few of our recent reviews",
+      "links": [
+        {
+          "href": "https://www.facebook.com/pages/category/Orthodontist/Orthoroks-Orthodontics-101241958047810/",
+          "icon": "facebook"
+        },
+        {
+          "href": "https://www.instagram.com/orthoroks/",
+          "icon": "instagram"
+        }
+      ],
       "testimonials": [
         {
-          "author": "Amy Lee Rife",
-          "testimonial": "Dr. Dutta and her staff are fantastic! Appointments are easy to get ... I’m confident my son will have a rockstar smile when treatment is complete. I highly recommend Orthoroks Orthodontics for children and adults alike."
+          "author": "Heather Sholander",
+          "testimonial": "Dr Dutta and her staff are fantastic! Appointments are easy to get whether it\u0019s for a broken bracket or routine. Dr Dutta is there every step of the way to explain the process in detail and I\u0019m confident my son will have a rockstar smile when treatment is complete. I highly recommend Orthoroks Orthodontics for children and adults alike."
         },
         {
-          "author": "Meagan Kiely",
-          "testimonial": "Dr. Dutta and her staff are just amazing. I feel seen and heard and lifted up at every visit. My daughter feels like a rockstar every time she walks in the door."
+          "author": "Deb D",
+          "testimonial": "Excellent care and a friendly team. Scheduling has always been straightforward and the staff makes every visit comfortable."
         },
         {
-          "author": "Katie Reinke",
-          "testimonial": "Office is friendly and accommodating. Dr. Dutta is great! Kids feel comfortable there and the appointments run on time!"
-        },
-        {
-          "author": "Breayana",
-          "testimonial": "I had an amazing experience! My treatment plan was easy to follow, and fit my lifestyle. The staff at Orthoroks are professional, kind, and always positive!"
+          "author": "Amit M",
+          "testimonial": "Professional staff and doctor. Treat patients very well. Glad I found this place. Mindy was very great to get me started on day one with Invisalign."
         }
       ],
       "component_options": {
@@ -373,14 +378,23 @@
       },
       "has_background": true,
       "background": "bg1",
-      "linear_gradient": "linear-gradient(0deg, #EFF6F8 0%, rgba(239, 246, 248, 0) 100%)"
+      "linear_gradient": ""
     },
     {
       "acf_fc_layout": "multi_use_banner",
       "title": "Follow Us",
       "content_block": "social_block",
       "text": "",
-      "social_links": [],
+      "social_links": [
+        {
+          "href": "https://www.facebook.com/pages/category/Orthodontist/Orthoroks-Orthodontics-101241958047810/",
+          "icon": "facebook"
+        },
+        {
+          "href": "https://www.instagram.com/orthoroks/",
+          "icon": "instagram"
+        }
+      ],
       "email": "",
       "button": {
         "type": "nuxt",
@@ -406,8 +420,8 @@
       "add_texture": false,
       "linear_gradient": "",
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/391155843_Group_of_young_people_using_and_looking_at_mobile.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/391155843_Group_of_young_people_using_and_looking_at_mobile.jpg",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/598302363_Group_of_multigenerational_people_taking_selfie_wi.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/598302363_Group_of_multigenerational_people_taking_selfie_wi.jpg",
         "alt": "Parents with kids relaxing in front of home",
         "aria_hidden": false,
         "bgColor": "",
@@ -433,8 +447,8 @@
       "button": {
         "type": "nuxt",
         "style": "primary",
-        "label": "Request Appointment",
-        "aria_label": "Request appointment",
+        "label": "Request an Appointment",
+        "aria_label": "Request an appointment with Orthoroks",
         "href": "",
         "path": "/contact",
         "hash": "#form",
@@ -454,9 +468,9 @@
       "add_texture": false,
       "linear_gradient": "",
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/68999753_Pediatric_dentist_examining_a_little_boys_teeth.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/68999753_Pediatric_dentist_examining_a_little_boys_teeth.jpg",
-        "alt": "Enjoying time together",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/118488359_Happy_parents_with_their_children.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/118488359_Happy_parents_with_their_children.jpg",
+        "alt": "Family enjoying time together",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -473,14 +487,14 @@
     },
     {
       "seo": {
-        "page_title": "Home - Orthoroks Orthodontics",
-        "page_description": "Orthoroks Orthodontics in Hunt Valley provides braces, clear aligners, and surgical orthodontics for kids, teens, and adults. Call (410) 498-6464 to schedule.",
-        "page_keywords": "orthodontics, braces, clear aligners, Invisalign, Hunt Valley, Maryland, surgical orthodontics",
+        "page_title": "Orthoroks | Baltimore County Orthodontist",
+        "page_description": "Orthoroks Orthodontics provides family-focused orthodontic care in Baltimore County: Invisalign, braces, InBrace, and personalized treatment. Call (410) 498-646",
+        "page_keywords": "orthodontist Baltimore County, Invisalign, braces, InBrace, clear aligners, orthodontics, Orthoroks",
         "additional_settings": false,
         "social_meta": {
           "og_meta": {
-            "title": "Orthoroks Orthodontics — Hunt Valley, MD",
-            "description": "Orthoroks Orthodontics in Hunt Valley provides braces, clear aligners, and surgical orthodontics for kids, teens, and adults. Call (410) 498-6464 to schedule.",
+            "title": "Orthoroks | Family-Focused Orthodontics in Baltimore County",
+            "description": "Orthoroks offers modern, compassionate orthodontic care for children, teens, and adults. Book a consult or request a virtual visit.",
             "image": "https://orthoroks.com/wp-content/uploads/Hero_banner.jpg"
           }
         }
@@ -490,10 +504,10 @@
   "About": [
     {
       "acf_fc_layout": "hero",
-      "title": "Family-Focused Orthodontist in Baltimore County",
+      "title": "About Us",
       "text": "",
       "button": {
-        "type": "nuxt",
+        "type": "custom",
         "style": "primary",
         "label": "",
         "aria_label": "",
@@ -507,9 +521,9 @@
       },
       "media_type": "image",
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-jpg,q-auto,fo-auto/217063122_Tween_Girls_in_Middle_School_Hugging.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-webp,q-auto,fo-auto/217063122_Tween_Girls_in_Middle_School_Hugging.jpg",
-        "alt": "Team of orthodontic professionals smiling in the practice lobby",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-jpg,q-auto,fo-auto/191531294_Medical_dentist_team_in_dental_office_discuss_abou.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-webp,q-auto,fo-auto/191531294_Medical_dentist_team_in_dental_office_discuss_abou.jpg",
+        "alt": "Family smiling together at OrthoRoks Orthodontics reception",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -530,19 +544,19 @@
     },
     {
       "acf_fc_layout": "block_text_simple",
-      "title": "OUR PRACTICE / Our Mission",
+      "title": "Our Mission",
       "paragraphs": [
         {
-          "text": "Orthoroks opened its doors in 2020, but Dr. Richa Dutta’s commitment to creating confident, healthy smiles began long before then. Our team is dedicated to delivering a comfortable, stress-free “rok-star” experience for kids, teens and adults, with care that feels personal and respectful."
+          "text": "Our mission is to deliver personalized, high-quality orthodontic care in a welcoming environment, listening closely to each patient and building treatment plans around their goals and lifestyle."
         },
         {
-          "text": "We offer a wide range of orthodontic options, including ceramic braces, traditional metal braces, InBrace, and clear aligners such as Invisalign<sup>®</sup>. We tailor every treatment plan to each patient’s goals, lifestyle, and budget so you get the outcome that fits you."
+          "text": "We use the latest digital tools, including digital scans and clear aligner workflows, to make treatment more accurate and comfortable while offering both visible and discreet options like metal braces, ceramic braces, and InBrace lingual braces."
         },
         {
-          "text": "Our practice uses up-to-date technology, like digital scans to avoid messy impressions, and we prioritize gentle techniques and clear communication. Whether you need a simple phase of care or surgical orthodontics, we work to make treatment as convenient and predictable as possible."
+          "text": "Affordability and convenience matter to us, so we work with families to create plans that fit clinical needs and budgets, and we provide flexible scheduling to minimize disruption to your daily life."
         },
         {
-          "text": "Located in Hunt Valley Towne Centre, we welcome new patients from the surrounding communities. Call us at (410) 498-6464 to request an appointment or learn more about care for your family."
+          "text": "Above all, we focus on compassionate care, clear communication, and predictable processes so every patient leaves feeling confident in their smile and in our team."
         }
       ],
       "component_options": {
@@ -560,12 +574,12 @@
     },
     {
       "acf_fc_layout": "tabs",
-      "title": "Meet Dr. Dutta | Hunt Valley Orthodontist",
+      "title": "Meet Dr. Richa Dutta",
       "paragraphs": [],
       "image": {
         "src": "https://orthoroks.com/wp-content/uploads/dr-dutta.jpg",
         "webp": "",
-        "alt": "Dr. Richa Dutta smiling",
+        "alt": "Dr. Richa Dutta portrait",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -584,16 +598,16 @@
           "header": "Professional",
           "paragraphs": [
             {
-              "text": "Dr. Richa Dutta is an orthodontist, entrepreneur, mother and community leader who approaches care with energy and compassion. She treats each patient as an individual and believes great orthodontics starts with listening, clear expectations, and a collaborative plan."
+              "text": "Dr. Richa Dutta is an orthodontist, entrepreneur, mother, and community leader with a passion for transforming smiles and supporting patients through every step of treatment. She brings patient-focused care and modern digital workflows to every case."
             },
             {
-              "text": "Her practice philosophy centers on delivering modern, evidence-based care while keeping the experience calm and confidence-building for patients of all ages."
+              "text": "Dr. Dutta emphasizes clear communication, conservative treatment planning, and advanced options so patients can choose what fits their lifestyle and goals."
             }
           ],
           "image": {
             "src": "https://orthoroks.com/wp-content/uploads/dr-dutta.jpg",
             "webp": "",
-            "alt": "Dr. Richa Dutta headshot",
+            "alt": "Dr. Richa Dutta smiling",
             "aria_hidden": false,
             "bgColor": "",
             "imageBackground": false,
@@ -602,7 +616,7 @@
             "forceAlt": "",
             "loading_mask": "",
             "image_selection_hints": {
-              "context_category": "About Hero"
+              "context_category": "Experienced"
             }
           }
         },
@@ -610,13 +624,13 @@
           "header": "Education",
           "paragraphs": [
             {
-              "text": "Dr. Dutta began dental training in India and went on to complete an Advanced Standing Program at the University of Southern California. She earned a Master of Science degree in Orthodontics from Boston University, completing specialty training that prepared her to offer complex orthodontic care."
+              "text": "Dr. Dutta trained in India, completed an Advanced Standing Program at the University of Southern California, and earned a Masters in Orthodontics at Boston University. Her extensive formal training gives her a strong foundation in both clinical care and orthodontic science."
             }
           ],
           "image": {
             "src": "https://orthoroks.com/wp-content/uploads/dr-dutta.jpg",
             "webp": "",
-            "alt": "Dr. Dutta in clinic",
+            "alt": "Dr. Richa Dutta headshot",
             "aria_hidden": false,
             "bgColor": "",
             "imageBackground": false,
@@ -633,13 +647,13 @@
           "header": "Personal",
           "paragraphs": [
             {
-              "text": "Outside the office Dr. Dutta enjoys reading, traveling and mentoring future dental professionals through an internship program she runs. She is active in local volunteer efforts and brings that same spirit of service to patient care."
+              "text": "Outside the office Dr. Dutta is an avid reader and an advocate for dental education. She runs mentorship and internship programs for students, volunteers with local organizations, and stays active in professional leadership roles to advance the specialty."
             }
           ],
           "image": {
             "src": "https://orthoroks.com/wp-content/uploads/dr-dutta.jpg",
             "webp": "",
-            "alt": "Dr. Dutta smiling with a patient",
+            "alt": "Dr. Richa Dutta portrait",
             "aria_hidden": false,
             "bgColor": "",
             "imageBackground": false,
@@ -671,14 +685,93 @@
       "preserve_image": true
     },
     {
+      "acf_fc_layout": "block_grid",
+      "title": "Meet the Team",
+      "items": [
+        {
+          "name": "Elizabeth",
+          "position": "Orthodontic Assistant",
+          "bio": "Hi, I'm Elizabeth. I’ve been an Orthodontic Assistant since 2015 and love watching our patients’ smiles transform. When I’m not at work I enjoy traveling and cheering on my son at his sports events.",
+          "image": {
+            "src": "https://orthoroks.com/wp-content/uploads/Elizabeth.jpg",
+            "webp": "",
+            "alt": "Elizabeth, Orthodontic Assistant",
+            "aria_hidden": false,
+            "bgColor": "",
+            "imageBackground": false,
+            "addLoader": false,
+            "objectPosition": "",
+            "forceAlt": "",
+            "loading_mask": "",
+            "image_selection_hints": {
+              "context_category": "Experienced"
+            }
+          }
+        },
+        {
+          "name": "Abby",
+          "position": "Financial Coordinator",
+          "bio": "Hello, I'm Abby, the Financial Coordinator. I help patients navigate financial and insurance options so they can get the treatment they want. Outside work I enjoy reading, playing the French horn, and spending time outdoors.",
+          "image": {
+            "src": "https://orthoroks.com/wp-content/uploads/Abby.jpg",
+            "webp": "",
+            "alt": "Abby, Financial Coordinator",
+            "aria_hidden": false,
+            "bgColor": "",
+            "imageBackground": false,
+            "addLoader": false,
+            "objectPosition": "",
+            "forceAlt": "",
+            "loading_mask": "",
+            "image_selection_hints": {
+              "context_category": "Experienced"
+            }
+          }
+        },
+        {
+          "name": "Hanna",
+          "position": "Treatment Coordinator",
+          "bio": "Hi, I'm Hanna, the Treatment Coordinator. I have over ten years in customer service and love guiding patients toward the best treatment path. When I’m not at work I enjoy Disney movies and playing with my four cats.",
+          "image": {
+            "src": "https://orthoroks.com/wp-content/uploads/Hanna.jpg",
+            "webp": "",
+            "alt": "Hanna, Treatment Coordinator",
+            "aria_hidden": false,
+            "bgColor": "",
+            "imageBackground": false,
+            "addLoader": false,
+            "objectPosition": "",
+            "forceAlt": "",
+            "loading_mask": "",
+            "image_selection_hints": {
+              "context_category": "Experienced"
+            }
+          }
+        }
+      ],
+      "component_options": {
+        "hash": "",
+        "component_padding": "full",
+        "component_margins": "none",
+        "hide_component": false
+      },
+      "has_bio": true,
+      "large_title": false,
+      "center_title": false,
+      "background": "bg1",
+      "add_texture": false,
+      "linear_gradient": "",
+      "preserve_image": true
+    },
+    {
       "acf_fc_layout": "single_image_slider",
       "title": "Our Office",
       "carousel_aria": "Office Tour Carousel",
       "slides": [
         {
-          "src": "https://orthoroks.com/wp-content/uploads/Hero_banner.jpg",
+          "src": "https://orthoroks.com/wp-content/uploads/photo-gallery/imported_from_media_libray/OrthoRoks-Orthodontics-002.jpg?bwg=1601318294",
           "webp": "",
-          "alt": "Orthoroks office exterior banner",
+          "alt": "Office - OrthoRoks Orthodontics-002",
           "aria_hidden": false,
           "bgColor": "",
           "imageBackground": false,
@@ -688,9 +781,9 @@
           "loading_mask": "#eef6f8"
         },
         {
-          "src": "https://orthoroks.com/wp-content/uploads/treatments.jpg",
+          "src": "https://orthoroks.com/wp-content/uploads/photo-gallery/imported_from_media_libray/OrthoRoks-Orthodontics-003.jpg?bwg=1601318294",
           "webp": "",
-          "alt": "Treatment room and digital orthodontic equipment",
+          "alt": "Office - OrthoRoks Orthodontics-003",
           "aria_hidden": false,
           "bgColor": "",
           "imageBackground": false,
@@ -700,9 +793,9 @@
           "loading_mask": "#eef6f8"
         },
         {
-          "src": "https://orthoroks.com/wp-content/uploads/about-hero-family.jpg",
+          "src": "https://orthoroks.com/wp-content/uploads/photo-gallery/imported_from_media_libray/OrthoRoks-Orthodontics-004.jpg?bwg=1601318294",
           "webp": "",
-          "alt": "Family visiting the Orthoroks office",
+          "alt": "Office - OrthoRoks Orthodontics-004",
           "aria_hidden": false,
           "bgColor": "",
           "imageBackground": false,
@@ -712,9 +805,21 @@
           "loading_mask": "#eef6f8"
         },
         {
-          "src": "https://orthoroks.com/wp-content/uploads/about-dutta-family-hero.jpg",
+          "src": "https://orthoroks.com/wp-content/uploads/photo-gallery/imported_from_media_libray/OrthoRoks-Orthodontics-015.jpg?bwg=1601318294",
           "webp": "",
-          "alt": "Dr. Dutta with family and patients",
+          "alt": "Office - OrthoRoks Orthodontics-015",
+          "aria_hidden": false,
+          "bgColor": "",
+          "imageBackground": false,
+          "addLoader": false,
+          "objectPosition": "",
+          "forceAlt": "",
+          "loading_mask": "#eef6f8"
+        },
+        {
+          "src": "https://orthoroks.com/wp-content/uploads/photo-gallery/imported_from_media_libray/OrthoRoks-Orthodontics-030.jpg?bwg=1601318294",
+          "webp": "",
+          "alt": "Office - OrthoRoks Orthodontics-030",
           "aria_hidden": false,
           "bgColor": "",
           "imageBackground": false,
@@ -738,19 +843,19 @@
     },
     {
       "acf_fc_layout": "image_text",
-      "title": "Community Involvement / Volunteer Work",
+      "title": "Community Involvement",
       "paragraphs": [
         {
           "has_heading": false,
           "heading": "",
-          "text": "Dr. Dutta and the Orthoroks team are active in the Hunt Valley community, volunteering at events, supporting local schools, and running an internship program to introduce students to dentistry. Patients often tell us they appreciate the practice’s community support and consistent involvement in local events."
+          "text": "Dr. Dutta and the OrthoRoks team volunteer at local events, provide mentorship and internships for students interested in dentistry, and support community organizations. Outreach and education are central to the practice’s patient-first mission."
         }
       ],
       "accordion": [],
       "image": {
         "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/265652617_People_Donating_Food_To_Charity_Food_Bank_Collecti.jpg",
         "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/265652617_People_Donating_Food_To_Charity_Food_Bank_Collecti.jpg",
-        "alt": "Graphic representing community support",
+        "alt": "OrthoRoks team volunteering at a community event",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -797,8 +902,8 @@
       "button": {
         "type": "nuxt",
         "style": "primary",
-        "label": "Request Appointment",
-        "aria_label": "Request appointment",
+        "label": "Request an Appointment",
+        "aria_label": "Request an appointment with Orthoroks",
         "href": "",
         "path": "/contact",
         "hash": "#form",
@@ -818,9 +923,9 @@
       "add_texture": false,
       "linear_gradient": "",
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/186439743_dental_care_savings_concept_beautiful_smiling_woma.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/186439743_dental_care_savings_concept_beautiful_smiling_woma.jpg",
-        "alt": "Enjoying time together",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/157568480_happy_family_with_smartphone_at_home.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/157568480_happy_family_with_smartphone_at_home.jpg",
+        "alt": "Family enjoying time together",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -837,14 +942,14 @@
     },
     {
       "seo": {
-        "page_title": "About Orthoroks Orthodontics | Hunt Valley, MD",
-        "page_description": "Learn about Orthoroks Orthodontics, Dr. Richa Dutta and the Hunt Valley team providing patient-centered orthodontic care including InBrace and Invisalign®.",
-        "page_keywords": "Orthoroks, Orthodontics, Hunt Valley, Invisalign, InBrace, Dr. Richa Dutta",
+        "page_title": "About | OrthoRoks Orthodontics",
+        "page_description": "Learn about OrthoRoks Orthodontics, Dr. Richa Dutta, and their patient-first approach to braces, Invisalign®, and modern orthodontic care in Hunt Valley, MD.",
+        "page_keywords": "OrthoRoks Orthodontics, Orthodontist, Invisalign, InBrace, Braces, Hunt Valley",
         "additional_settings": false,
         "social_meta": {
           "og_meta": {
-            "title": "About Orthoroks Orthodontics | Hunt Valley, MD",
-            "description": "Meet Dr. Richa Dutta and the Orthoroks team. We offer modern orthodontic care, digital scans, and flexible scheduling in Hunt Valley.",
+            "title": "About | OrthoRoks Orthodontics",
+            "description": "Learn about OrthoRoks Orthodontics, Dr. Richa Dutta, and their patient-first approach to braces, Invisalign®, and modern orthodontic care in Hunt Valley, MD.",
             "image": "https://orthoroks.com/wp-content/uploads/about-hero-family.jpg"
           }
         }
@@ -854,26 +959,26 @@
   "Get Started": [
     {
       "acf_fc_layout": "hero",
-      "title": "Family-Focused Orthodontist in Baltimore County",
+      "title": "Get Started",
       "text": "",
       "button": {
-        "type": "nuxt",
+        "type": "custom",
         "style": "primary",
-        "label": "Schedule an Initial Consultation",
-        "aria_label": "schedule an initial consultation",
+        "label": "",
+        "aria_label": "",
         "href": "",
-        "path": "/contact",
-        "hash": "#contact",
+        "path": "",
+        "hash": "",
         "external": false,
         "include_icon": false,
-        "icon": "tooth-two-v1",
+        "icon": "pencil",
         "color": "black"
       },
       "media_type": "image",
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-jpg,q-auto,fo-auto/25182244_Pretty_girl_wearing_braces_smiling_cheerfully.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-webp,q-auto,fo-auto/25182244_Pretty_girl_wearing_braces_smiling_cheerfully.jpg",
-        "alt": "Orthoroks team smiling in front of clinic",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-jpg,q-auto,fo-auto/84442233_Father_With_Daughter_At_Reception_Of_Dentists_Surg.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-webp,q-auto,fo-auto/84442233_Father_With_Daughter_At_Reception_Of_Dentists_Surg.jpg",
+        "alt": "Smiling family welcomed at Orthoroks Orthodontics front desk",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -897,19 +1002,19 @@
         {
           "has_heading": false,
           "heading": "",
-          "text": "New patients are welcome. Your first visit is an initial consultation where we discuss your goals, review your medical history, and explore the treatment options that make the most sense for you or your child."
+          "text": "Your first visit to Orthoroks establishes a vital foundation. During this appointment we gather your medical history, take any necessary X-rays, and give you time to meet Dr. Dutta and our team. We’ll explain recommended treatment options and answer questions about timing and the overall process."
         },
         {
           "has_heading": false,
           "heading": "",
-          "text": "We use comfortable, digital scans instead of traditional impressions and create individualized treatment plans so every care recommendation fits your lifestyle. To schedule, call (410) 498-6464 or request an appointment online."
+          "text": "We’ll also review insurance, payment policies, and any financial options. To save time at your consultation, please complete the English online health history form before your visit: https://www.orthoii-forms.com/HealthHistoryFull.aspx?culture=en-US&custid=3775"
         }
       ],
       "accordion": [],
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/84442233_Father_With_Daughter_At_Reception_Of_Dentists_Surg.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/84442233_Father_With_Daughter_At_Reception_Of_Dentists_Surg.jpg",
-        "alt": "Family visiting Orthoroks for a new patient consultation",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/48850703_Teenage_girl_happy_to_visit_the_dentist.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/48850703_Teenage_girl_happy_to_visit_the_dentist.jpg",
+        "alt": "Parent and child checking in at orthodontic reception",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -920,7 +1025,7 @@
         "image_selection_hints": null
       },
       "video": {
-        "type": "embedded",
+        "type": "file",
         "src": ""
       },
       "buttons": [],
@@ -949,10 +1054,10 @@
       "title": "Financing & Insurance",
       "paragraphs": [
         {
-          "text": "The goal of the team at Orthoroks is to listen and make a plan that suits each patient’s needs both financially and modality wise."
+          "text": "One of the biggest barriers to starting treatment is cost, and we work to make orthodontics affordable. We accept most major insurance plans, file claims electronically when possible, and offer in‑office flexible payment plans."
         },
         {
-          "text": "We review your insurance benefits and explain estimated patient responsibility, and flexible payment plans are available to fit family budgets. Our team will discuss treatment options such as Invisalign<sup>®</sup> aligners, metal or ceramic braces, InBrace, and surgical orthodontics, and help you choose a financial plan that supports your goals."
+          "text": "We also offer third‑party financing options, including CareCredit and Cherry. We provide discounts for paying in full and can help you review your coverage—for Cherry payments see: https://pay.withcherry.com/orthoroks-orthodontics?utm_source=merchant&utm_medium=website. For insurance questions call (888) 885-ROKS or contact our Financial Coordinator."
         }
       ],
       "component_options": {
@@ -975,14 +1080,14 @@
         {
           "has_heading": false,
           "heading": "",
-          "text": "Please complete our online health history before your first appointment so we can provide safe, personalized care. Use the online intake form to submit your information, and if you need to request an appointment you can do so from our contact page."
+          "text": "Before your appointment, please complete our health history forms so we can provide safe, personalized care. You can print the PDF to bring with you or complete the online intake before your visit."
         }
       ],
       "accordion": [],
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/232435916_Electronic_medical_record_with_patient_data_and_he.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/232435916_Electronic_medical_record_with_patient_data_and_he.jpg",
-        "alt": "Orthoroks clinic logo",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/306422676_Female_visitor_filling_out_medicine_documents.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/306422676_Female_visitor_filling_out_medicine_documents.jpg",
+        "alt": "Patient filling out orthodontic health history forms online",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -993,10 +1098,25 @@
         "image_selection_hints": null
       },
       "video": {
-        "type": "embedded",
+        "type": "file",
         "src": ""
       },
       "buttons": [
+        {
+          "button": {
+            "type": "anchor",
+            "style": "secondary",
+            "label": "Printable Health History Form",
+            "aria_label": "printable health history form",
+            "href": "https://orthoroks.com/wp-content/uploads/Orthoroks-Health-History-Form.pdf",
+            "path": "",
+            "hash": "",
+            "external": true,
+            "include_icon": false,
+            "icon": "envelope",
+            "color": "black"
+          }
+        },
         {
           "button": {
             "type": "anchor",
@@ -1016,14 +1136,14 @@
           "button": {
             "type": "anchor",
             "style": "secondary",
-            "label": "Request Appointment",
-            "aria_label": "request appointment",
-            "href": "https://orthoroks.com/contact/#contact",
+            "label": "Alternate Online Health History",
+            "aria_label": "alternate online health history",
+            "href": "https://www.orthoii-forms.com/HealthHistoryFull.aspx?culture=en-US&custid=3775",
             "path": "",
             "hash": "",
             "external": true,
             "include_icon": false,
-            "icon": "phone",
+            "icon": "envelope",
             "color": "black"
           }
         }
@@ -1058,8 +1178,8 @@
       "button": {
         "type": "nuxt",
         "style": "primary",
-        "label": "Request Appointment",
-        "aria_label": "Request appointment",
+        "label": "Request an Appointment",
+        "aria_label": "Request an appointment with Orthoroks",
         "href": "",
         "path": "/contact",
         "hash": "#form",
@@ -1079,9 +1199,9 @@
       "add_texture": false,
       "linear_gradient": "",
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/202645547_Portrait_of_dentist_standing_with_arms_crossed.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/202645547_Portrait_of_dentist_standing_with_arms_crossed.jpg",
-        "alt": "Enjoying time together",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/439148846_Hispanic_teenager_girl_with_dental_braces_wearing.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/439148846_Hispanic_teenager_girl_with_dental_braces_wearing.jpg",
+        "alt": "Family enjoying time together",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -1099,14 +1219,14 @@
     {
       "seo": {
         "page_title": "Get Started | Orthoroks Orthodontics",
-        "page_description": "Start your orthodontic journey with Orthoroks. Learn what to expect at your first visit, complete new patient forms online, and request an appointment today.",
-        "page_keywords": "orthodontics, new patients, health history, Orthoroks, Hunt Valley",
+        "page_description": "Learn what to expect on your first visit to Orthoroks Orthodontics, access health history forms, and explore financing and insurance options.",
+        "page_keywords": "orthodontics, new patient, health history, financing, Orthoroks Orthodontics",
         "additional_settings": false,
         "social_meta": {
           "og_meta": {
             "title": "Get Started | Orthoroks Orthodontics",
-            "description": "Start your orthodontic journey with Orthoroks. Learn what to expect at your first visit, complete new patient forms online, and request an appointment today.",
-            "image": "https://orthoroks.com/wp-content/uploads/Hero_banner.jpg"
+            "description": "Learn what to expect on your first visit to Orthoroks Orthodontics, access health history forms, and explore financing and insurance options.",
+            "image": "https://orthoroks.com/wp-content/uploads/started-hero.jpg"
           }
         }
       }
@@ -1115,10 +1235,10 @@
   "Treatments": [
     {
       "acf_fc_layout": "hero",
-      "title": "Treatments",
+      "title": "Specializing in orthodontic treatment for ALL AGES",
       "text": "",
       "button": {
-        "type": "custom",
+        "type": "nuxt",
         "style": "primary",
         "label": "",
         "aria_label": "",
@@ -1127,14 +1247,14 @@
         "hash": "",
         "external": false,
         "include_icon": false,
-        "icon": "pencil",
+        "icon": "tooth-two-v2",
         "color": "black"
       },
       "media_type": "image",
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-jpg,q-auto,fo-auto/16042402_opened_mouth_and_dentists_hands_with_instruments.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-webp,q-auto,fo-auto/16042402_opened_mouth_and_dentists_hands_with_instruments.jpg",
-        "alt": "Orthodontic team smiling with patients, demonstrating all-ages care",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-jpg,q-auto,fo-auto/426352804_A_happy_elderly_woman_puts_on_transparent_removabl.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-webp,q-auto,fo-auto/426352804_A_happy_elderly_woman_puts_on_transparent_removabl.jpg",
+        "alt": "Smiling patients of all ages at Lakeshore Orthodontics",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -1155,19 +1275,46 @@
     },
     {
       "acf_fc_layout": "image_text",
-      "title": "Early Intervention",
+      "title": "Early Intervention / Phase One (early) treatment",
       "paragraphs": [
         {
           "has_heading": false,
           "heading": "",
-          "text": "Early Intervention and airway analysis are part of our approach for growing patients. We evaluate jaw growth, breathing, and tooth development early so we can recommend simpler, gentler treatment when possible and make a plan that fits each child’s needs."
+          "text": "Yes, orthodontic correction can begin while a child still has baby teeth. Some problems are significant enough that early action helps guide jaw growth and prevents more complex issues later."
+        },
+        {
+          "has_heading": false,
+          "heading": "",
+          "text": "Phase One treatment is typically started between ages 7 and 10 and usually lasts about 12 to 21 months. The main goals are to address serious concerns early, improve jaw development, and boost confidence while permanent teeth erupt."
+        },
+        {
+          "has_heading": false,
+          "heading": "",
+          "text": "Parents should assume a follow-up period could be needed; many children still require comprehensive braces later once growth and tooth eruption are complete."
         }
       ],
-      "accordion": [],
+      "accordion": [
+        {
+          "header": "Phase One overview",
+          "paragraphs": [
+            {
+              "text": "Phase One focuses on correcting major bite or growth problems early. We monitor development closely and may pause treatment to let permanent teeth come in before starting full comprehensive care."
+            }
+          ],
+          "image": {
+            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/25182244_Pretty_girl_wearing_braces_smiling_cheerfully.jpg",
+            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/25182244_Pretty_girl_wearing_braces_smiling_cheerfully.jpg",
+            "alt": "Young patient receiving early orthodontic intervention",
+            "image_selection_hints": {
+              "context_category": "Kid friendly"
+            }
+          }
+        }
+      ],
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/416491612_Dentist_examines_little_patient_Happy_smiling_kid.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/416491612_Dentist_examines_little_patient_Happy_smiling_kid.jpg",
-        "alt": "Smiling family and children at orthodontic practice",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/29222435_Cute_Latino_Girl_Smiling_with_Braces.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/29222435_Cute_Latino_Girl_Smiling_with_Braces.jpg",
+        "alt": "Smiling family enjoying time together",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -1192,7 +1339,7 @@
       },
       "reverse": false,
       "has_buttons": false,
-      "has_accordion": false,
+      "has_accordion": true,
       "is_dynamic": false,
       "use_video": false,
       "large_image": false,
@@ -1206,19 +1353,24 @@
     },
     {
       "acf_fc_layout": "image_text",
-      "title": "Adult Braces & Treatment",
+      "title": "Adult Braces Options",
       "paragraphs": [
         {
           "has_heading": false,
           "heading": "",
-          "text": "We provide orthodontic treatment tailored for adults, including traditional braces and clear aligner options, with treatment plans that respect your schedule and esthetic preferences."
+          "text": "It is never too late to pursue orthodontic treatment. A significant and growing portion of patients are adults, and treatment today is discreet, efficient, and tailored to busy lifestyles."
+        },
+        {
+          "has_heading": false,
+          "heading": "",
+          "text": "We offer adult-friendly choices including ceramic braces, clear aligners such as Invisalign<sup>®</sup>, traditional metal braces, and lingual options like InBrace so you can pick the balance of visibility and performance that works for you."
         }
       ],
       "accordion": [],
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/211024688_Woman_Wearing_Clear_Aligner_In_Dental_Clinic.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/211024688_Woman_Wearing_Clear_Aligner_In_Dental_Clinic.jpg",
-        "alt": "Adult patient smiling after orthodontic treatment",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/81317876_Braces_Teeth_Female_Smile.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/81317876_Braces_Teeth_Female_Smile.jpg",
+        "alt": "Two stylish smiling teens taking selfie with braces",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -1236,7 +1388,7 @@
       },
       "buttons": [],
       "component_options": {
-        "hash": "adult-orthodontics",
+        "hash": "braces",
         "component_padding": "half",
         "component_margins": "none",
         "hide_component": false
@@ -1257,22 +1409,33 @@
     },
     {
       "acf_fc_layout": "image_text",
-      "title": "Metal & Ceramic Braces",
-      "paragraphs": [],
+      "title": "Braces (Metal & Ceramic)",
+      "paragraphs": [
+        {
+          "has_heading": false,
+          "heading": "",
+          "text": "Traditional metal braces remain a reliable, durable option for comprehensive tooth movement. They are effective for complex cases and allow for personal touches like colored elastics."
+        },
+        {
+          "has_heading": false,
+          "heading": "",
+          "text": "Ceramic braces offer a more discreet fixed-braces alternative. They blend with tooth color while still providing the control of bracket-and-wire treatment, though patients may notice initial pressure for a few days after adjustments."
+        }
+      ],
       "accordion": [
         {
-          "header": "Metal Braces (Traditional)",
+          "header": "Traditional Metal Braces",
           "paragraphs": [
             {
-              "text": "Traditional metal braces are powerful and reliable. They are a great option for many cases and are popular with younger patients who enjoy customizing bracket colors."
+              "text": "Metal braces are durable and cost-effective. Small brackets and wires apply steady force to move teeth into the correct position over time."
             }
           ],
           "image": {
-            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/1434442_happy_teen_girl_smiling.jpg",
-            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/1434442_happy_teen_girl_smiling.jpg",
-            "alt": "Close-up of traditional metal braces on teeth",
+            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/462250205_closeup_of_smiling_young_woman_with_transparent_br.jpg",
+            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/462250205_closeup_of_smiling_young_woman_with_transparent_br.jpg",
+            "alt": "Dental Checkup with Braces",
             "image_selection_hints": {
-              "context_category": "Braces"
+              "context_category": "Teen"
             }
           }
         },
@@ -1280,23 +1443,23 @@
           "header": "Ceramic Braces",
           "paragraphs": [
             {
-              "text": "Ceramic braces offer the strength of braces with a more discreet look. Tooth-colored brackets blend with your smile for a less noticeable treatment."
+              "text": "Ceramic brackets match tooth color for a less noticeable appearance. They offer effective treatment while helping adults and image-conscious teens feel more confident during care."
             }
           ],
           "image": {
-            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/180646541_Healthy_smile_woman_with_clear_brackets.jpg",
-            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/180646541_Healthy_smile_woman_with_clear_brackets.jpg",
-            "alt": "Patient wearing ceramic braces",
+            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/1434442_happy_teen_girl_smiling.jpg",
+            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/1434442_happy_teen_girl_smiling.jpg",
+            "alt": "Smiling Woman with Clear Aligner",
             "image_selection_hints": {
-              "context_category": "Braces"
+              "context_category": "Teen"
             }
           }
         }
       ],
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/180646554_Womans_smile_with_clear_dental_braces_on_teeth.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/180646554_Womans_smile_with_clear_dental_braces_on_teeth.jpg",
-        "alt": "Two teens smiling with braces",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/59969131_Young_black_woman_smiling_with_braces.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/59969131_Young_black_woman_smiling_with_braces.jpg",
+        "alt": "Two stylish smiling teens taking selfie with braces",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -1305,7 +1468,7 @@
         "forceAlt": "",
         "loading_mask": "",
         "image_selection_hints": {
-          "context_category": "Teen"
+          "context_category": "Treatments Hero"
         }
       },
       "video": {
@@ -1335,24 +1498,24 @@
     },
     {
       "acf_fc_layout": "image_text",
-      "title": "Clear Aligner Therapy (Invisalign<sup>®</sup> & Spark)",
+      "title": "Clear Aligner Therapy",
       "paragraphs": [
         {
           "has_heading": false,
           "heading": "",
-          "text": "Clear, removable aligners are made from digital scans to move teeth comfortably and discreetly. Aligners are removable for eating, brushing, and flossing, which many patients prefer for daily life."
+          "text": "Clear aligner therapy, including Invisalign<sup>®</sup>, offers a discreet, removable alternative to braces. Aligners are custom-made from digital scans to fit comfortably and move teeth incrementally."
         },
         {
           "has_heading": false,
           "heading": "",
-          "text": "We support leading systems, including Invisalign<sup>®</sup> and Spark, and use precise digital planning to deliver a comfortable fit."
+          "text": "Benefits include the ability to remove aligners for eating and oral hygiene, reduced irritation from brackets, and a low-profile look during treatment."
         }
       ],
       "accordion": [],
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/412396002_Invisalign.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/412396002_Invisalign.jpg",
-        "alt": "Clear aligner being fitted over teeth",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/163056473_Glad_girl_using_orthodontic_device_for_adjusting_t.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/163056473_Glad_girl_using_orthodontic_device_for_adjusting_t.jpg",
+        "alt": "Close-up of Invisalign aligners being placed on teeth",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -1361,7 +1524,7 @@
         "forceAlt": "",
         "loading_mask": "",
         "image_selection_hints": {
-          "context_category": "Aligners"
+          "context_category": "Adult"
         }
       },
       "video": {
@@ -1391,24 +1554,24 @@
     },
     {
       "acf_fc_layout": "image_text",
-      "title": "Surgical Orthodontics (Orthognathic Surgery)",
+      "title": "Surgical Orthodontics",
       "paragraphs": [
         {
           "has_heading": false,
           "heading": "",
-          "text": "Surgical orthodontics combines orthodontic care with oral surgery to correct jaw discrepancies that affect bite, breathing, and facial balance. Our team plans treatment closely with oral surgeons to achieve the best functional and esthetic outcomes."
+          "text": "Surgical orthodontics, or orthognathic surgery, combines orthodontic treatment with oral surgery to correct jaw discrepancies that affect chewing, speech, breathing, and facial balance."
         },
         {
           "has_heading": false,
           "heading": "",
-          "text": "Orthodontic treatment before and after surgery aligns the teeth so the surgeon can reposition the jaws with precision, improving chewing, speech, and long-term oral health."
+          "text": "We coordinate closely with oral surgeons, using X-rays and models to plan the sequence of tooth alignment and precise jaw repositioning for the best functional and aesthetic outcome."
         }
       ],
       "accordion": [],
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/163056473_Glad_girl_using_orthodontic_device_for_adjusting_t.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/163056473_Glad_girl_using_orthodontic_device_for_adjusting_t.jpg",
-        "alt": "Clinical image representing surgical orthodontics and jaw alignment",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/393180333_Dental_3d_scanner_monitor_in_the_dentists_office_S.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/393180333_Dental_3d_scanner_monitor_in_the_dentists_office_S.jpg",
+        "alt": "Orthodontic patient receiving orthognathic surgical consultation",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -1447,68 +1610,84 @@
     },
     {
       "acf_fc_layout": "image_text",
-      "title": "Technology",
+      "title": "Technology & FAQs",
       "paragraphs": [
         {
           "has_heading": false,
           "heading": "",
-          "text": "We use digital tools to improve comfort, precision, and predictability. From intraoral scanning to 3D treatment planning, technology helps us create efficient, personalized plans."
+          "text": "We use modern digital tools to improve comfort, precision, and predictability. Digital scanning, high-resolution imaging, and 3D planning help us design treatment that fits your lifestyle and goals."
         }
       ],
       "accordion": [
         {
-          "header": "Digital Scanning",
+          "header": "Digital Scanning / Impressions",
           "paragraphs": [
             {
-              "text": "We use digital scans instead of traditional impressions to improve patient comfort and capture highly accurate 3D records for planning and appliance fabrication."
+              "text": "Digital scans replace messy impressions and produce fast, accurate 3D models for aligners and appliances. The process is comfortable and speeds up treatment planning."
             }
           ],
           "image": {
-            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/271991695_Young_woman_ready_to_computer_3d_tomography_of_tee.jpg",
-            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/271991695_Young_woman_ready_to_computer_3d_tomography_of_tee.jpg",
-            "alt": "Digital intraoral scanner illustration",
+            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/167612220_Young_woman_patient_standing_in_x-ray_machine.jpg",
+            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/167612220_Young_woman_patient_standing_in_x-ray_machine.jpg",
+            "alt": "iTero digital scanner in use during orthodontic consultation",
             "image_selection_hints": {
               "context_category": "Initial Visit"
             }
           }
         },
         {
-          "header": "InBrace (Lingual Braces)",
+          "header": "InBrace / Lingual Options",
           "paragraphs": [
             {
-              "text": "InBrace is a lingual option that places a custom, motorized system behind the teeth for a discreet braces experience that is hidden from view."
-            }
-          ],
-          "image": {
-            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/136172958_Girl_taking_digital_3D_panoramic_dental_x-ray.jpg",
-            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/136172958_Girl_taking_digital_3D_panoramic_dental_x-ray.jpg",
-            "alt": "InBrace logo",
-            "image_selection_hints": {
-              "context_category": "Treatments Hero"
-            }
-          }
-        },
-        {
-          "header": "Clear Aligner Technology",
-          "paragraphs": [
-            {
-              "text": "We support leading clear aligner systems, including Invisalign<sup>®</sup> and Spark, using digital planning to produce aligners that fit precisely and move teeth comfortably."
+              "text": "For patients who want the power of fixed braces without visible brackets, lingual systems such as InBrace place hardware behind the teeth for a discreet option."
             }
           ],
           "image": {
             "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/361445351_Cone_Beam_CT_Scanner_machine_CBCT_3D_xray_for_face.jpg",
             "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/361445351_Cone_Beam_CT_Scanner_machine_CBCT_3D_xray_for_face.jpg",
-            "alt": "Spark clear aligner logo",
+            "alt": "Digital X-ray equipment showing detailed orthodontic imaging",
             "image_selection_hints": {
-              "context_category": "Aligners"
+              "context_category": "Technology"
+            }
+          }
+        },
+        {
+          "header": "Airway Analysis & Surgical Planning",
+          "paragraphs": [
+            {
+              "text": "Complex jaw and airway cases are evaluated with detailed imaging and coordinated planning between your orthodontist and oral surgeon to optimize function and aesthetics."
+            }
+          ],
+          "image": {
+            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/389197724_Dentist_scanning_patients_teeth_with_modern_scanni.jpg",
+            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/389197724_Dentist_scanning_patients_teeth_with_modern_scanni.jpg",
+            "alt": "3D treatment planning software showing orthodontic simulation",
+            "image_selection_hints": {
+              "context_category": "Surgery"
+            }
+          }
+        },
+        {
+          "header": "Common FAQs / Resources",
+          "paragraphs": [
+            {
+              "text": "We answer common questions about discomfort, oral hygiene with braces, foods to avoid, Phase One treatment, and adult treatment options. Visit our resources section or ask our team at your consultation for personalized guidance."
+            }
+          ],
+          "image": {
+            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/654069940_Dentist_Shows_3D_Scanned_Picture_of_Scanned_Teeth.jpg",
+            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/654069940_Dentist_Shows_3D_Scanned_Picture_of_Scanned_Teeth.jpg",
+            "alt": "Modern dentist office interior with advanced technology",
+            "image_selection_hints": {
+              "context_category": "FAQ Hero"
             }
           }
         }
       ],
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/167612220_Young_woman_patient_standing_in_x-ray_machine.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/167612220_Young_woman_patient_standing_in_x-ray_machine.jpg",
-        "alt": "Modern orthodontic technology in clinic",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/271991695_Young_woman_ready_to_computer_3d_tomography_of_tee.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/271991695_Young_woman_ready_to_computer_3d_tomography_of_tee.jpg",
+        "alt": "Modern dentist office interior with advanced technology",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -1538,7 +1717,7 @@
       "use_video": false,
       "large_image": false,
       "has_background": false,
-      "background": "bg1",
+      "background": "bg2",
       "linear_gradient": "",
       "add_texture": false,
       "large_title": false,
@@ -1555,8 +1734,8 @@
       "button": {
         "type": "nuxt",
         "style": "primary",
-        "label": "Request Appointment",
-        "aria_label": "Request appointment",
+        "label": "Request an Appointment",
+        "aria_label": "Request an appointment with Orthoroks",
         "href": "",
         "path": "/contact",
         "hash": "#form",
@@ -1576,9 +1755,9 @@
       "add_texture": false,
       "linear_gradient": "",
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/118488359_Happy_parents_with_their_children.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/118488359_Happy_parents_with_their_children.jpg",
-        "alt": "Enjoying time together",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/202645547_Portrait_of_dentist_standing_with_arms_crossed.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/202645547_Portrait_of_dentist_standing_with_arms_crossed.jpg",
+        "alt": "Family enjoying time together",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -1595,15 +1774,15 @@
     },
     {
       "seo": {
-        "page_title": "Treatments | Orthoroks Orthodontics",
-        "page_description": "Comprehensive orthodontic care for kids, teens, and adults, including metal and ceramic braces, Invisalign®, surgical orthodontics, and modern digital tools.",
-        "page_keywords": "orthodontics, braces, ceramic braces, metal braces, Invisalign, clear aligners, orthognathic surgery, orthodontic technology",
+        "page_title": "Treatments | OrthoRoks Orthodontics",
+        "page_description": "Explore OrthoRoks Orthodontics' treatments for all ages: early intervention, braces, clear aligners, surgical care, and modern digital technology.",
+        "page_keywords": "orthodontics, braces, Invisalign, clear aligners, early intervention, orthognathic surgery, digital scanning",
         "additional_settings": false,
         "social_meta": {
           "og_meta": {
-            "title": "Treatments | Orthoroks Orthodontics",
-            "description": "Comprehensive orthodontic care for kids, teens, and adults, including metal and ceramic braces, Invisalign®, surgical orthodontics, and modern digital tools.",
-            "image": "https://orthoroks.com/wp-content/uploads/treatments.jpg"
+            "title": "Treatments | OrthoRoks Orthodontics",
+            "description": "Explore OrthoRoks Orthodontics' treatments for all ages: early intervention, braces, clear aligners, surgical care, and modern digital technology.",
+            "image": "https://d2jdm9a19iwpm4.cloudfront.net/treatments/treatments-hero.jpg"
           }
         }
       }
@@ -1612,26 +1791,26 @@
   "Contact": [
     {
       "acf_fc_layout": "hero",
-      "title": "Contact Us — Call (410) 498-6464",
+      "title": "Contact Us",
       "text": "",
       "button": {
-        "type": "custom",
+        "type": "anchor",
         "style": "primary",
         "label": "Request an Appointment",
-        "aria_label": "Request an Appointment",
+        "aria_label": "Request an appointment at Orthoroks Orthodontics",
         "href": "https://orthoroks.com/contact/#contact",
         "path": "",
-        "hash": "contact",
+        "hash": "",
         "external": true,
         "include_icon": false,
         "icon": "pencil",
-        "color": "black"
+        "color": "primary"
       },
       "media_type": "image",
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-jpg,q-auto,fo-auto/600329009_Man_making_an_appointment_with_medical_staffs_at_r.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-webp,q-auto,fo-auto/600329009_Man_making_an_appointment_with_medical_staffs_at_r.jpg",
-        "alt": "Hero banner showing practice - Orthoroks",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-jpg,q-auto,fo-auto/285911421_Client_of_private_dentistry_smiling_while_singing.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-webp,q-auto,fo-auto/285911421_Client_of_private_dentistry_smiling_while_singing.jpg",
+        "alt": "Orthoroks Orthodontics reception desk with appointment book and phone",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -1652,7 +1831,7 @@
     },
     {
       "acf_fc_layout": "map",
-      "title": "Our Location / Directions",
+      "title": "Our Location",
       "component_options": {
         "hash": "",
         "component_padding": "half",
@@ -1679,14 +1858,14 @@
     {
       "seo": {
         "page_title": "Contact Orthoroks Orthodontics | Hunt Valley Orthodontist",
-        "page_description": "Contact Orthoroks Orthodontics in Hunt Valley. Call (410) 498-6464, request an appointment online, or complete the new patient health history form before your 첫",
-        "page_keywords": "Orthoroks contact, orthodontist Hunt Valley, orthodontic appointment, new patient form",
+        "page_description": "Contact Orthoroks Orthodontics in Hunt Valley, MD. Call (410) 498-6464, email contact@orthoroks.com, request appointments or complete new patient forms online.",
+        "page_keywords": "Orthoroks contact, Hunt Valley orthodontist, orthodontic appointment, new patient forms",
         "additional_settings": false,
         "social_meta": {
           "og_meta": {
             "title": "Contact Orthoroks Orthodontics | Hunt Valley Orthodontist",
-            "description": "Contact Orthoroks Orthodontics in Hunt Valley. Call (410) 498-6464, request an appointment online, or complete the new patient health history form before your 첫",
-            "image": "https://orthoroks.com/wp-content/uploads/Hero_banner.jpg"
+            "description": "Contact Orthoroks Orthodontics in Hunt Valley, MD. Call (410) 498-6464, email contact@orthoroks.com, request appointments or complete new patient forms online.",
+            "image": "https://orthoroks.com/wp-content/uploads/contactHero.jpg"
           }
         }
       }
@@ -1707,14 +1886,14 @@
         "hash": "",
         "external": false,
         "include_icon": false,
-        "icon": "pencil",
+        "icon": "phone",
         "color": "black"
       },
       "media_type": "image",
       "image": {
-        "src": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-jpg,q-auto,fo-auto/285911421_Client_of_private_dentistry_smiling_while_singing.jpg",
-        "webp": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-webp,q-auto,fo-auto/285911421_Client_of_private_dentistry_smiling_while_singing.jpg",
-        "alt": "Patient smiling with orthodontic braces in our Emeryville office",
+        "src": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-jpg,q-auto,fo-auto/158720629_Dentist_female_posing_at_consultation.jpg",
+        "webp": "https://ik.imagekit.io/rooster/tr:w-1920,h-1280,f-webp,q-auto,fo-auto/158720629_Dentist_female_posing_at_consultation.jpg",
+        "alt": "Welcoming orthodontic team in a modern bright clinic, patient-focused care and friendly consultation",
         "aria_hidden": false,
         "bgColor": "",
         "imageBackground": false,
@@ -1722,7 +1901,9 @@
         "objectPosition": "",
         "forceAlt": "",
         "loading_mask": "",
-        "image_selection_hints": null
+        "image_selection_hints": {
+          "context_category": "New Patients Hero"
+        }
       },
       "video": {
         "src": "",
@@ -1738,23 +1919,23 @@
         {
           "has_heading": false,
           "heading": "",
-          "text": "Answers to common questions about appointments, forms, treatments, and visiting our office."
+          "text": "Find answers to common questions about becoming a patient, forms, insurance, financing, treatments, and appointments. If you don’t see your question below, please contact us directly. Source site content for contact and appointment info is available on the site."
         }
       ],
       "accordion": [
         {
-          "header": "How do I request an appointment?",
+          "header": "How do I become a new patient / where do I fill out new patient forms?",
           "paragraphs": [
             {
-              "text": "Use our Request Appointment / Contact page: https://orthoroks.com/contact/#contact. For phone scheduling call (410) 498-6464."
+              "text": "Complete our New Patient health history form online before your first visit: Full New Patient form (English): https://www.orthoii-forms.com/HealthHistoryFull.aspx?culture=en-US&custid=3775 Alternate English form link (patient forms page): https://orthoii-forms.com/custom/3775/HealthHistory/healthhistory.aspx?custid=3775 These are the live online patient form URLs used on the site."
             }
           ],
-          "has_media": false,
+          "has_media": true,
           "media_type": "image",
           "image": {
             "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/974226401_Clinic_patient_hands_writing_medical_documents_in.jpg",
             "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/974226401_Clinic_patient_hands_writing_medical_documents_in.jpg",
-            "alt": "Happy Family Portrait",
+            "alt": "Patient completing a new patient health history form on a tablet in a modern orthodontic reception area",
             "aria_hidden": false,
             "bgColor": "",
             "imageBackground": false,
@@ -1762,26 +1943,28 @@
             "objectPosition": "",
             "forceAlt": "",
             "loading_mask": "",
-            "image_selection_hints": null
+            "image_selection_hints": {
+              "context_category": "Initial Visit"
+            }
           },
           "video": {
-            "type": "embedded",
+            "type": "file",
             "src": ""
           }
         },
         {
-          "header": "What patient forms do I need to complete before my visit?",
+          "header": "How do I request an appointment?",
           "paragraphs": [
             {
-              "text": "New patients can complete the online health-history form (English) here: https://orthoii-forms.com/custom/3775/HealthHistory/healthhistory.aspx?custid=3775."
+              "text": "Request an appointment online via our contact page anchor or call the office: Request Appointment / contact anchor: https://orthoroks.com/contact/#contact Phone: (410) 498-6464"
             }
           ],
-          "has_media": false,
+          "has_media": true,
           "media_type": "image",
           "image": {
-            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/306422676_Female_visitor_filling_out_medicine_documents.jpg",
-            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/306422676_Female_visitor_filling_out_medicine_documents.jpg",
-            "alt": "Couple Enjoying Time Together",
+            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/232435916_Electronic_medical_record_with_patient_data_and_he.jpg",
+            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/232435916_Electronic_medical_record_with_patient_data_and_he.jpg",
+            "alt": "Office poster and reception area at Orthoroks Orthodontics, showing a welcoming patient-first environment",
             "aria_hidden": false,
             "bgColor": "",
             "imageBackground": false,
@@ -1789,45 +1972,20 @@
             "objectPosition": "",
             "forceAlt": "",
             "loading_mask": "",
-            "image_selection_hints": null
-          },
-          "video": {
-            "type": "embedded",
-            "src": ""
-          }
-        },
-        {
-          "header": "What are your office hours?",
-          "paragraphs": [
-            {
-              "text": "Monday – Thursday: 7:30am – 5:30pm; Friday: 7:30am – 4:00pm."
+            "image_selection_hints": {
+              "context_category": "Contact Hero"
             }
-          ],
-          "has_media": false,
-          "media_type": "image",
-          "image": {
-            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/195547164_People_clang_glasses_sitting_at_dinner_table_in_sp.jpg",
-            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/195547164_People_clang_glasses_sitting_at_dinner_table_in_sp.jpg",
-            "alt": "Collaborative Team Spirit Moment",
-            "aria_hidden": false,
-            "bgColor": "",
-            "imageBackground": false,
-            "addLoader": false,
-            "objectPosition": "",
-            "forceAlt": "",
-            "loading_mask": "",
-            "image_selection_hints": null
           },
           "video": {
-            "type": "embedded",
+            "type": "file",
             "src": ""
           }
         },
         {
-          "header": "Where is the office located?",
+          "header": "Do you offer virtual consults?",
           "paragraphs": [
             {
-              "text": "100 Shawan Rd, Ste E, Hunt Valley, MD 21030 — map: https://goo.gl/maps/tHFQZF5aNo53kszG7."
+              "text": "Yes, virtual consults are available. Indicate your interest on the contact form or request an appointment online and our team will provide next steps for a remote consultation."
             }
           ],
           "has_media": false,
@@ -1835,7 +1993,7 @@
           "image": {
             "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/325115121_Health_Insurance_Concept.jpg",
             "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/325115121_Health_Insurance_Concept.jpg",
-            "alt": "Smiling Man Working at Desk",
+            "alt": "",
             "aria_hidden": false,
             "bgColor": "",
             "imageBackground": false,
@@ -1846,7 +2004,34 @@
             "image_selection_hints": null
           },
           "video": {
-            "type": "embedded",
+            "type": "file",
+            "src": ""
+          }
+        },
+        {
+          "header": "What are the office hours and location?",
+          "paragraphs": [
+            {
+              "text": "Office hours: Monday – Thursday: 7:30am – 5:30pm; Friday: 7:30am – 4:00pm Address: 100 Shawan Rd, Ste E, Hunt Valley, MD 21030 (map link available on the site)."
+            }
+          ],
+          "has_media": false,
+          "media_type": "image",
+          "image": {
+            "src": "",
+            "webp": "",
+            "alt": "",
+            "aria_hidden": false,
+            "bgColor": "",
+            "imageBackground": false,
+            "addLoader": false,
+            "objectPosition": "",
+            "forceAlt": "",
+            "loading_mask": "",
+            "image_selection_hints": null
+          },
+          "video": {
+            "type": "file",
             "src": ""
           }
         },
@@ -1854,15 +2039,15 @@
           "header": "What treatments do you offer?",
           "paragraphs": [
             {
-              "text": "We offer Clear Aligner Therapy (Invisalign and others), Metal Braces, Ceramic Braces, InBrace (lingual), and surgical orthodontics when indicated. Learn more on our Treatments pages."
+              "text": "We provide a full range of orthodontic treatments including Invisalign<sup>®</sup> clear aligner therapy, metal braces, ceramic (clear) braces, InBrace lingual braces, and surgical orthodontics. Learn more on our Treatments page: https://orthoroks.com/treatments/"
             }
           ],
-          "has_media": false,
+          "has_media": true,
           "media_type": "image",
           "image": {
-            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/479238532_Man_Dental_Teeth_Question_Mark.jpg",
-            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/479238532_Man_Dental_Teeth_Question_Mark.jpg",
-            "alt": "Mother and Daughter Smiling Together",
+            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/265970598_People_medicine_stomatology_and_health_care_concep.jpg",
+            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/265970598_People_medicine_stomatology_and_health_care_concep.jpg",
+            "alt": "Illustration of orthodontic treatment options including clear aligners, metal braces, and ceramic braces in a modern clinic setting",
             "aria_hidden": false,
             "bgColor": "",
             "imageBackground": false,
@@ -1870,26 +2055,28 @@
             "objectPosition": "",
             "forceAlt": "",
             "loading_mask": "",
-            "image_selection_hints": null
+            "image_selection_hints": {
+              "context_category": "Treatments Hero"
+            }
           },
           "video": {
-            "type": "embedded",
+            "type": "file",
             "src": ""
           }
         },
         {
-          "header": "Do you offer Invisalign / clear aligners?",
+          "header": "What payment, insurance, and financing options are available?",
           "paragraphs": [
             {
-              "text": "Yes — we provide clear aligner therapy (Invisalign and similar systems). See the Invisalign section for details."
+              "text": "We accept most PPO dental insurance plans and file claims for reimbursement. We offer discounts for paying in full, flexible in-office payment plans, and third-party financing options such as Cherry: https://pay.withcherry.com/orthoroks-orthodontics For insurance verification or financial questions call: (888) 885-ROKS."
             }
           ],
           "has_media": false,
           "media_type": "image",
           "image": {
-            "src": "https://d25xczrsvvsqdg.cloudfront.net/cueorthodontics-about-hero.jpg",
-            "webp": "https://d25xczrsvvsqdg.cloudfront.net/cueorthodontics-about-hero.webp",
-            "alt": "Happy Family Portrait",
+            "src": "",
+            "webp": "",
+            "alt": "",
             "aria_hidden": false,
             "bgColor": "",
             "imageBackground": false,
@@ -1900,23 +2087,23 @@
             "image_selection_hints": null
           },
           "video": {
-            "type": "embedded",
+            "type": "file",
             "src": ""
           }
         },
         {
-          "header": "Do you offer virtual consultations?",
+          "header": "Who will I see at my visits / meet the team?",
           "paragraphs": [
             {
-              "text": "Virtual consults are available — see the contact page for options."
+              "text": "Our Meet the Team page features staff photos and bios, including Dr. Richa Dutta and team members Elizabeth, Abby, and Hanna, so you can get to know the people who will care for you."
             }
           ],
           "has_media": false,
           "media_type": "image",
           "image": {
-            "src": "https://d25xczrsvvsqdg.cloudfront.net/cueorthodontics-contact-hero.jpg",
-            "webp": "https://d25xczrsvvsqdg.cloudfront.net/cueorthodontics-contact-hero.webp",
-            "alt": "Couple Enjoying Time Together",
+            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/313853855_Professional_Dentist_showing_jaw_and_teeth_the_x-.jpg",
+            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/313853855_Professional_Dentist_showing_jaw_and_teeth_the_x-.jpg",
+            "alt": "",
             "aria_hidden": false,
             "bgColor": "",
             "imageBackground": false,
@@ -1927,23 +2114,23 @@
             "image_selection_hints": null
           },
           "video": {
-            "type": "embedded",
+            "type": "file",
             "src": ""
           }
         },
         {
-          "header": "Who will I see during treatment?",
+          "header": "Where can I find forms, downloads, or patient paperwork?",
           "paragraphs": [
             {
-              "text": "Treatment is provided by Dr. Richa Dutta and the Orthoroks team. (Short bio and team information are on the About page.)"
+              "text": "Patient forms are provided online. New patient (full health history form): https://www.orthoii-forms.com/HealthHistoryFull.aspx?culture=en-US&custid=3775 Alternate patient form page: https://orthoii-forms.com/custom/3775/HealthHistory/healthhistory.aspx?custid=3775"
             }
           ],
           "has_media": false,
           "media_type": "image",
           "image": {
-            "src": "https://d25xczrsvvsqdg.cloudfront.net/cueorthodontics-about-community.jpg",
-            "webp": "https://d25xczrsvvsqdg.cloudfront.net/cueorthodontics-about-community.webp",
-            "alt": "Collaborative Team Spirit Moment",
+            "src": "",
+            "webp": "",
+            "alt": "",
             "aria_hidden": false,
             "bgColor": "",
             "imageBackground": false,
@@ -1954,61 +2141,7 @@
             "image_selection_hints": null
           },
           "video": {
-            "type": "embedded",
-            "src": ""
-          }
-        },
-        {
-          "header": "How do I submit a question or online contact form and what happens afterward?",
-          "paragraphs": [
-            {
-              "text": "Submit through https://orthoroks.com/contact/#contact. After submitting, the site shows a thank-you/confirmation page (\"Thanks for contacting us, We will reach you shortly.\")."
-            }
-          ],
-          "has_media": false,
-          "media_type": "image",
-          "image": {
-            "src": "https://ik.imagekit.io/rooster/tr:w-1000,f-jpg,q-auto,fo-auto/280865013_Portrait_of_smiling_Asian_girl_sitting_in_dental_c.jpg",
-            "webp": "https://ik.imagekit.io/rooster/tr:w-1000,f-webp,q-auto,fo-auto/280865013_Portrait_of_smiling_Asian_girl_sitting_in_dental_c.jpg",
-            "alt": "Smiling Man Working at Desk",
-            "aria_hidden": false,
-            "bgColor": "",
-            "imageBackground": false,
-            "addLoader": false,
-            "objectPosition": "",
-            "forceAlt": "",
-            "loading_mask": "",
-            "image_selection_hints": null
-          },
-          "video": {
-            "type": "embedded",
-            "src": ""
-          }
-        },
-        {
-          "header": "Are there downloadable PDFs or other forms?",
-          "paragraphs": [
-            {
-              "text": "The site provides the online English Health History form (link above). No other PDF downloads were found in the provided site files."
-            }
-          ],
-          "has_media": false,
-          "media_type": "image",
-          "image": {
-            "src": "https://d25xczrsvvsqdg.cloudfront.net/cueorthodontics-home-spotlight.jpg",
-            "webp": "https://d25xczrsvvsqdg.cloudfront.net/cueorthodontics-home-spotlight.webp",
-            "alt": "Mother and Daughter Smiling Together",
-            "aria_hidden": false,
-            "bgColor": "",
-            "imageBackground": false,
-            "addLoader": false,
-            "objectPosition": "",
-            "forceAlt": "",
-            "loading_mask": "",
-            "image_selection_hints": null
-          },
-          "video": {
-            "type": "embedded",
+            "type": "file",
             "src": ""
           }
         }
@@ -2022,15 +2155,15 @@
     },
     {
       "seo": {
-        "page_title": "FAQ | Orthoroks",
-        "page_description": "Answers to common questions about appointments, new-patient forms, treatments, and visiting Orthoroks in Hunt Valley, MD.",
-        "page_keywords": "orthodontics, FAQ, Orthoroks, Invisalign, braces, new patient, health history",
+        "page_title": "FAQ | Orthoroks Orthodontics",
+        "page_description": "Answers to common questions about becoming a patient, forms, insurance, financing, treatments, and scheduling at Orthoroks Orthodontics.",
+        "page_keywords": "orthodontics, braces, Invisalign, FAQ, Orthoroks Orthodontics",
         "additional_settings": false,
         "social_meta": {
           "og_meta": {
-            "title": "FAQ | Orthoroks",
-            "description": "Answers to common questions about appointments, new-patient forms, treatments, and visiting Orthoroks in Hunt Valley, MD.",
-            "image": ""
+            "title": "FAQ | Orthoroks Orthodontics",
+            "description": "Answers to common questions about becoming a patient, forms, insurance, financing, treatments, and scheduling at Orthoroks Orthodontics.",
+            "image": "https://orthoroks.com/wp-content/uploads/Hero_banner.jpg"
           }
         }
       }
