@@ -1,156 +1,160 @@
 {
-    "default": {
-      "colors": [
-        {
-          "label": "primary",
-          "color": {
-            "red": 54,
-            "green": 80,
-            "blue": 100,
-            "alpha": 1
-          },
-          "hex": "#365064",
-          "accessibility": {
-            "luminance": 0.07,
-            "luminancePercent": "7%",
-            "recommendedTextColor": "#ffffff",
-            "contrastRatio": 8.44,
-            "wcagRating": "AAA"
-          }
+  "default": {
+    "colors": [
+      {
+        "label": "primary",
+        "color": {
+          "red": 26,
+          "green": 127,
+          "blue": 142,
+          "alpha": 1
         },
-        {
-          "label": "secondary",
-          "color": {
-            "red": 77,
-            "green": 107,
-            "blue": 144,
-            "alpha": 1
-          },
-          "hex": "#4d6b90",
-          "accessibility": {
-            "luminance": 0.14,
-            "luminancePercent": "14%",
-            "recommendedTextColor": "#ffffff",
-            "contrastRatio": 5.5,
-            "wcagRating": "AA"
-          }
-        },
-        {
-          "label": "accent",
-          "color": {
-            "red": 0,
-            "green": 0,
-            "blue": 255,
-            "alpha": 1
-          },
-          "hex": "#0000ff",
-          "accessibility": {
-            "luminance": 0.07,
-            "luminancePercent": "7%",
-            "recommendedTextColor": "#ffffff",
-            "contrastRatio": 8.59,
-            "wcagRating": "AAA"
-          }
-        },
-        {
-          "label": "text",
-          "color": {
-            "red": 51,
-            "green": 51,
-            "blue": 51,
-            "alpha": 1
-          },
-          "hex": "#333333",
-          "accessibility": {
-            "luminance": 0.03,
-            "luminancePercent": "3%",
-            "recommendedTextColor": "#ffffff",
-            "contrastRatio": 12.63,
-            "wcagRating": "AAA"
-          }
-        },
-        {
-          "label": "bg-1",
-          "color": {
-            "red": 255,
-            "green": 255,
-            "blue": 255,
-            "alpha": 1
-          },
-          "hex": "#ffffff",
-          "accessibility": {
-            "luminance": 1,
-            "luminancePercent": "100%",
-            "recommendedTextColor": "#000000",
-            "contrastRatio": 21,
-            "wcagRating": "AAA"
-          }
-        },
-        {
-          "label": "bg-2",
-          "color": {
-            "red": 238,
-            "green": 238,
-            "blue": 238,
-            "alpha": 1
-          },
-          "hex": "#eeeeee",
-          "accessibility": {
-            "luminance": 0.85,
-            "luminancePercent": "85%",
-            "recommendedTextColor": "#000000",
-            "contrastRatio": 18.1,
-            "wcagRating": "AAA"
-          }
-        },
-        {
-          "label": "topbar-light",
-          "color": {
-            "red": 239,
-            "green": 239,
-            "blue": 239,
-            "alpha": 1
-          },
-          "hex": "#efefef",
-          "accessibility": {
-            "luminance": 0.86,
-            "luminancePercent": "86%",
-            "recommendedTextColor": "#000000",
-            "contrastRatio": 18.26,
-            "wcagRating": "AAA"
-          }
-        },
-        {
-          "label": "topbar-dark",
-          "color": {
-            "red": 54,
-            "green": 80,
-            "blue": 100,
-            "alpha": 1
-          },
-          "hex": "#365064",
-          "accessibility": {
-            "luminance": 0.07,
-            "luminancePercent": "7%",
-            "recommendedTextColor": "#ffffff",
-            "contrastRatio": 8.44,
-            "wcagRating": "AAA"
-          }
+        "hex": "#1a7f8e",
+        "accessibility": {
+          "luminance": 0.17,
+          "luminancePercent": "17%",
+          "recommendedTextColor": "#ffffff",
+          "contrastRatio": 4.7,
+          "wcagRating": "AA"
         }
-      ],
-      "typography": [
-        {
-          "label": "font",
-          "font": "'Helvetica Neue', helvetica, arial, sans-serif"
+      },
+      {
+        "label": "secondary",
+        "color": {
+          "red": 68,
+          "green": 68,
+          "blue": 68,
+          "alpha": 1
         },
-        {
-          "label": "font-title",
-          "font": "'Helvetica Neue', sans-serif"
+        "hex": "#444444",
+        "accessibility": {
+          "luminance": 0.06,
+          "luminancePercent": "6%",
+          "recommendedTextColor": "#ffffff",
+          "contrastRatio": 9.74,
+          "wcagRating": "AAA"
         }
-      ],
-      "logo_url": null,
-      "logo_config": null,
-      "logo_colors": null,
-      "favicon_url": "http://www.sekijimaorthodontics.com/favicon.ico"
-    }
+      },
+      {
+        "label": "accent",
+        "color": {
+          "red": 181,
+          "green": 159,
+          "blue": 29,
+          "alpha": 1
+        },
+        "hex": "#b59f1d",
+        "accessibility": {
+          "luminance": 0.35,
+          "luminancePercent": "35%",
+          "recommendedTextColor": "#000000",
+          "contrastRatio": 7.94,
+          "wcagRating": "AAA"
+        }
+      },
+      {
+        "label": "text",
+        "color": {
+          "red": 26,
+          "green": 26,
+          "blue": 26,
+          "alpha": 1
+        },
+        "hex": "#1a1a1a",
+        "accessibility": {
+          "luminance": 0.01,
+          "luminancePercent": "1%",
+          "recommendedTextColor": "#ffffff",
+          "contrastRatio": 17.4,
+          "wcagRating": "AAA"
+        }
+      },
+      {
+        "label": "bg-1",
+        "color": {
+          "red": 255,
+          "green": 255,
+          "blue": 255,
+          "alpha": 1
+        },
+        "hex": "#ffffff",
+        "accessibility": {
+          "luminance": 1,
+          "luminancePercent": "100%",
+          "recommendedTextColor": "#000000",
+          "contrastRatio": 21,
+          "wcagRating": "AAA"
+        }
+      },
+      {
+        "label": "bg-2",
+        "color": {
+          "red": 245,
+          "green": 245,
+          "blue": 245,
+          "alpha": 1
+        },
+        "hex": "#f5f5f5",
+        "accessibility": {
+          "luminance": 0.91,
+          "luminancePercent": "91%",
+          "recommendedTextColor": "#000000",
+          "contrastRatio": 19.26,
+          "wcagRating": "AAA"
+        }
+      },
+      {
+        "label": "topbar-light",
+        "color": {
+          "red": 221,
+          "green": 221,
+          "blue": 221,
+          "alpha": 1
+        },
+        "hex": "#dddddd",
+        "accessibility": {
+          "luminance": 0.72,
+          "luminancePercent": "72%",
+          "recommendedTextColor": "#000000",
+          "contrastRatio": 15.46,
+          "wcagRating": "AAA"
+        }
+      },
+      {
+        "label": "topbar-dark",
+        "color": {
+          "red": 26,
+          "green": 127,
+          "blue": 142,
+          "alpha": 1
+        },
+        "hex": "#1a7f8e",
+        "accessibility": {
+          "luminance": 0.17,
+          "luminancePercent": "17%",
+          "recommendedTextColor": "#ffffff",
+          "contrastRatio": 4.7,
+          "wcagRating": "AA"
+        }
+      }
+    ],
+    "typography": [
+      {
+        "label": "font",
+        "font": "'Lato', helvetica, arial, sans-serif"
+      },
+      {
+        "label": "font-title",
+        "font": "'Raleway', sans-serif"
+      }
+    ],
+    "logo_url": "https://orthoroks.com/wp-content/uploads/footer-logo.png",
+    "logo_config": {
+      "type": "url",
+      "variant": "dark",
+      "url": "https://orthoroks.com/wp-content/uploads/footer-logo.png"
+    },
+    "logo_colors": null,
+    "favicon_url": "https://orthoroks.com/wp-content/uploads/cropped-ORTHOROKS_Icon-yellow-32x32.png"
   }
+}
